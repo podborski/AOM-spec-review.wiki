@@ -1,8 +1,14 @@
-In order to use LaTeX-like formulas you can add the following two lines to your bikeshed file.
+In order to use LaTeX-like formulas you can add the following two lines to your `header.include` file.
 
 ```html
 <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3.0.1/es5/tex-mml-chtml.js"></script>
+```
+
+Also include the following line in your `<pre>` tag in `index.bs` to be able to include these scripts in the `<head>` tag.
+
+```html
+Local Boilerplate: header yes
 ```
 
 After that you can write your formulas like this:
