@@ -30,6 +30,7 @@ When \(a \ne 0\), there are two solutions to \(ax^2 + bx + c = 0\) and they are
 
 which will render as:
 
-<img width="569" alt="image" src="https://github.com/podborski/AOM-spec-review/assets/40244254/7bc96dfa-ea5a-4ac1-ab85-3af8c49e823e">
+<img width="824" alt="Screenshot 2023-08-10 at 10 49 24" src="https://github.com/podborski/AOM-spec-review/assets/7467169/b4a8da35-bf0b-4bba-bc9c-063103c1f2cc">
+
 
 Supported TeX commands: https://docs.mathjax.org/en/latest/input/tex/macros/index.html
