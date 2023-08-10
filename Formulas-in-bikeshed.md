@@ -1,10 +1,14 @@
-In order to use LaTeX-like formulas you can add the following two lines to your `header.include` file.
+In order to use LaTeX-like formulas you can add the following two lines to the top of `index.bs` file.
 
 ```html
 <script>
 MathJax = {
+  loader: {
+     load: ['[tex]/tagFormat']
+  },
   tex: {
-    tags: "aml"
+    packages: {'[+]': ['tagFormat']},
+    tags: "all"
   },
 };
 </script>
@@ -16,12 +20,6 @@ MathJax = {
 
 - https://docs.mathjax.org/en/latest/input/tex/extensions.html
 - https://docs.mathjax.org/en/latest/web/configuration.html#configuring-mathjax
-
-Also include the following line in your `<pre>` tag in `index.bs` to be able to include these scripts in the `<head>` tag.
-
-```html
-Local Boilerplate: header yes
-```
 
 After that you can write your formulas like this:
 
