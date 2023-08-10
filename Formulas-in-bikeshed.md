@@ -1,4 +1,4 @@
-In order to use LaTeX-like formulas you can add the following two lines to the top of `index.bs` file.
+In order to use LaTeX-like formulas you can add the following lines to the bottom of `footer.include` file.
 
 ```html
 <script>
@@ -31,6 +31,5 @@ When \(a \ne 0\), there are two solutions to \(ax^2 + bx + c = 0\) and they are
 which will render as:
 
 <img width="569" alt="image" src="https://github.com/podborski/AOM-spec-review/assets/40244254/7bc96dfa-ea5a-4ac1-ab85-3af8c49e823e">
-
 
 Supported TeX commands: https://docs.mathjax.org/en/latest/input/tex/macros/index.html
